@@ -1,0 +1,21 @@
+# .NET build outputs
+**/bin/
+**/obj/
+
+# Local SQLite databases
+**/Data/*.db
+**/Data/*.db-shm
+**/Data/*.db-wal
+
+# Angular dependencies and build outputs
+smartsave-ui/node_modules/
+smartsave-ui/dist/
+.angular/
+
+# IDE and OS files
+.DS_Store
+.vscode/
+.idea/
+
+# Local environment variables and secrets
+.env
